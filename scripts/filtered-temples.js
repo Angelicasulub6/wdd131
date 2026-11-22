@@ -80,11 +80,11 @@ const temples = [
     imageUrl: "https://churchofjesuschristtemples.org/assets/img/temples/merida-mexico-temple/merida-mexico-temple-14119-main.jpg",
   },
   {
-    templeName: "Tegucigalpa Honduras",
-    location: "Comayagüela, Francisco Morazan, Honduras",
-    dedicated: "2013, March, 17",
-    area: 28254,
-    imageUrl: "https://churchofjesuschristtemples.org/assets/img/temples/tegucigalpa-honduras-temple/tegucigalpa-honduras-temple-3878-main.jpg",
+    templeName: "Puebla Mexico",
+    location: "Puebla, Puebla, Mexico",
+    dedicated: "2024, May, 19",
+    area: 35865,
+    imageUrl: "https://churchofjesuschristtemples.org/assets/img/temples/puebla-mexico-temple/puebla-mexico-temple-46342-main.jpg",
   },
   {
     templeName: "Brisbane Australia",
