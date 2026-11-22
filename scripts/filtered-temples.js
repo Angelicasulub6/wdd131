@@ -6,10 +6,10 @@ document.querySelector("#lastModified").textContent =
     "Last Modification: " + document.lastModified;
 
 
-    const mainnav = document.querySelector('.navigation');
-    const hambutton = document.querySelector('#menu');
+const mainnav = document.querySelector('.navigation');
+const hambutton = document.querySelector('#menu');
 
-    hambutton.addEventListener('click', () => {
+  hambutton.addEventListener('click', () => {
 	mainnav.classList.toggle('show');
 	hambutton.classList.toggle('show');
 });
@@ -72,5 +72,41 @@ const temples = [
     imageUrl:
     "https://content.churchofjesuschrist.org/templesldsorg/bc/Temples/photo-galleries/mexico-city-mexico/400x250/mexico-city-temple-exterior-1518361-wallpaper.jpg"
   },
-  // Add more temple objects here...
+  {
+    templeName: "Merida Mexico",
+    location: "Merida, Yucatan, Mexico",
+    dedicated: "2000, July, 8",
+    area: 10700,
+    imageUrl: "https://churchofjesuschristtemples.org/assets/img/temples/merida-mexico-temple/merida-mexico-temple-14119-main.jpg",
+  },
+  {
+    templeName: "Tegucigalpa Honduras",
+    location: "Comayagüela, Francisco Morazan, Honduras",
+    dedicated: "2013, March, 17",
+    area: 28254,
+    imageUrl: "https://churchofjesuschristtemples.org/assets/img/temples/tegucigalpa-honduras-temple/tegucigalpa-honduras-temple-3878-main.jpg",
+  },
+  {
+    templeName: "Brisbane Australia",
+    location: "Kangaroo Point, Queensland, Australia" ,
+    dedicated: "2003, June, 15",
+    area: 10700,
+    imageUrl: "https://churchofjesuschristtemples.org/assets/img/temples/brisbane-australia-temple/brisbane-australia-temple-62132-main.jpg",
+  }
 ];
+
+const templeContainer = document.querySelector("main");
+
+  temples.forEach(temple => {
+      const templeCard = `
+          <section>
+              <h3>${temple.templeName}</h3>
+              <p>Location: ${temple.location}</p>
+              <p>Dedicated: ${temple.dedicated}</p>
+              <p>Size: ${temple.area} sq ft</p>
+              <img src="${temple.imageUrl}" alt="${temple.templeName}" loading="lazy">
+          </section>
+      `;
+
+      templeContainer.innerHTML += templeCard;
+  });
