@@ -95,9 +95,14 @@ const temples = [
   }
 ];
 
+
+
 const templeContainer = document.querySelector("main");
 
-  temples.forEach(temple => {
+function displayTemples(templeList) {
+    templeContainer.innerHTML = "";
+
+  templeList.forEach(temple => {
       const templeCard = `
           <section>
               <h3>${temple.templeName}</h3>
@@ -110,3 +115,43 @@ const templeContainer = document.querySelector("main");
 
       templeContainer.innerHTML += templeCard;
   });
+}
+
+ document.querySelector("#old").addEventListener("click", () => {
+    const oldTemples = temples.filter(temple => 
+        Number(temple.dedicated.split(",")[0]) < 2000
+    );
+
+    displayTemples(oldTemples);
+});
+
+document.querySelector("#new").addEventListener("click", () => {
+    const newTemples = temples.filter(temple =>
+        Number(temple.dedicated.split(",")[0]) > 2000
+    );
+
+    displayTemples(newTemples);
+});
+
+document.querySelector("#large").addEventListener("click", () => {
+    const largeTemples = temples.filter(temple =>
+        temple.area > 90000
+    );
+
+    displayTemples(largeTemples);
+});
+
+document.querySelector("#small").addEventListener("click", () => {
+    const smallTemples = temples.filter(temple =>
+        temple.area < 10000
+    );
+
+    displayTemples(smallTemples);
+});
+
+document.querySelector("#home").addEventListener("click", () => {
+    displayTemples(temples);
+    templeContainer.innerHTML = "<h2>Home</h2>" + templeContainer.innerHTML;
+});
+
+displayTemples(temples)
