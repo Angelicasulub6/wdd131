@@ -77,21 +77,21 @@ const temples = [
     location: "Merida, Yucatan, Mexico",
     dedicated: "2000, July, 8",
     area: 10700,
-    imageUrl: "https://churchofjesuschristtemples.org/assets/img/temples/merida-mexico-temple/merida-mexico-temple-14119-main.jpg",
+    imageUrl: "https://content.churchofjesuschrist.org/templesldsorg/bc/Temples/photo-galleries/merida-mexico/400x250/merida-mexico-temple-lds-643980-wallpaper.jpg",
   },
   {
-    templeName: "Puebla Mexico",
-    location: "Puebla, Puebla, Mexico",
-    dedicated: "2024, May, 19",
-    area: 35865,
-    imageUrl: "https://churchofjesuschristtemples.org/assets/img/temples/puebla-mexico-temple/puebla-mexico-temple-46342-main.jpg",
+    templeName: "Hermosillo Mexico",
+    location: "Hermosillo, Sonora, Mexico",
+    dedicated: "2000, February, 27",
+    area: 10769,
+    imageUrl: "https://content.churchofjesuschrist.org/templesldsorg/bc/Temples/photo-galleries/hermosillo-sonora-mexico/400x400/hermosillo-mexico-temple-lds-171162-wallpaper.jpg",
   },
   {
     templeName: "Brisbane Australia",
     location: "Kangaroo Point, Queensland, Australia" ,
     dedicated: "2003, June, 15",
     area: 10700,
-    imageUrl: "https://churchofjesuschristtemples.org/assets/img/temples/brisbane-australia-temple/brisbane-australia-temple-62132-main.jpg",
+    imageUrl: "https://content.churchofjesuschrist.org/templesldsorg/bc/Temples/photo-galleries/brisbane-australia/400x250/brisbane-australia-temple-lds-745088-wallpaper.jpg",
   }
 ];
 
