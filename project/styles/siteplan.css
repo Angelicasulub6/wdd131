@@ -1,0 +1,104 @@
+:root {
+    --primary-color: #174A45;
+    --secondary-color: #244E8A;
+    --text-color: #302A24;
+    --background-color: #F6F0E4;
+    --heading-font: "National Park", sans-serif;
+    --body-font: "Jost", sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    display: flex;
+    background-color: var(--primary-color);
+    padding: .5rem;
+    align-items: center;
+}
+
+header img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.header-title {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.header-title h2 {
+    font-family: var(--body-font);
+    color: white;
+    font-size: 1rem;
+    margin: 0 13px;
+}
+
+.header-title h1 {
+    font-family: var(--heading-font);
+    color: white;
+    font-size: 2rem;
+    margin: 0 13px;
+}
+
+body {
+    background-color: var(--background-color);
+}
+
+section h2,
+.wireframes h2 {
+    font-family: var(--heading-font);
+    font-size: 1.5rem;
+    margin: 1rem 1.5rem;
+    color: var(--primary-color);
+    border-bottom: 2.5px solid var(--secondary-color);
+    padding-bottom: .3rem;
+    width: 160px;
+}
+
+p {
+font-family: var(--body-font);
+font-size: 1.1rem;
+margin: 0 1.5rem;
+color: var(--text-color);
+}
+
+ul {
+    font-family: var(--body-font);
+    font-size: 1rem;
+    margin: 0 2.5rem;
+    color: var(--text-color);
+}
+
+ .wireframes img {
+    display: block;
+    max-width: 90%;
+    height: auto;
+    margin: 1rem;
+}
+
+.wireframes h3 {
+    font-family: var(--body-font);
+    font-size: 1.3rem;
+    color: var(--secondary-color);
+    margin: 1rem 1.5rem;
+}
+
+footer {
+    display: block;
+    background-color: var(--primary-color);
+    padding: 1rem;
+}
+
+footer p {
+    color: white;
+    text-align: center;
+    font-family: var(--body-font);
+    font-size: 1.3rem;
+}
