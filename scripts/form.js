@@ -26,22 +26,16 @@ const products = [
   }
 ];
 
-const today = new Date();
-const currentYear = today.getFullYear();
-
-document.getElementById("currentYear").textContent = currentYear;
-
-document.getElementById("lastModified").textContent = "Last Modification: " + document.lastModified;
-
 const productSelect = document.getElementById("productName");
 
-products.forEach(product => {
-    const option = document.createElement("option");
-    option.value = product.id;
-    option.textContent = product.name;
-    productSelect.appendChild(option);
-
-});
+if (productSelect) {
+    products.forEach(product => {
+        const option = document.createElement("option");
+        option.value = product.id;
+        option.textContent = product.name;
+        productSelect.appendChild(option);
+    });
+}
 
 const reviewCounter = document.getElementById("reviewCounter");
 
@@ -53,3 +47,10 @@ if (reviewCounter) {
     localStorage.setItem("completedReviews", count);
     reviewCounter.textContent = count;
 }
+
+const today = new Date();
+const currentYear = today.getFullYear();
+
+document.getElementById("currentYear").textContent = currentYear;
+
+document.getElementById("lastModified").textContent = "Last Modification: " + document.lastModified;

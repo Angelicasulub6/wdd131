@@ -1,0 +1,163 @@
+:root {
+    --font-family: "Fjalla One", sans-serif;
+    --font-text: "National Park", sans-serif;
+    --primary-color: #176B57;
+    --secondary-color: #302A24;
+    --accent-color: #F4F1DE;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    display: block;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 1rem;
+    text-align: center;
+    font-family: var(--font-family);
+    font-size: 2.3rem;
+}
+
+
+
+body {
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--accent-color);
+}
+
+main {
+    flex: 1;
+}
+
+
+
+.review-form {
+    display: block;
+    margin-bottom: 1rem;
+    font-family: var(--font-family);
+    font-size: 1.3rem;
+    color: var(--secondary-color);
+    margin: 2rem auto;
+    max-width: 600px;
+    padding: 0 1rem;
+}
+
+select,
+.day,
+.text,
+.name {
+    width: 100%;
+    padding: 0.5rem;
+    margin: 0.5rem 0;
+    border: 1.2px solid var(--primary-color);
+    border-radius: 6px;
+    background-color: white;
+    color: var(--secondary-color);
+    font-family: var(--font-text);
+    font-size: 1rem;
+}
+
+.review-form legend {
+    margin: 1rem 0;
+    color: var(--secondary-color);
+}
+
+.review-form fieldset {
+    border: none;
+    margin-bottom: 1.5rem;
+    padding: 1rem 0;
+}
+
+.rating-options {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.rating-option {
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+}
+
+.review-form input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--primary-color);
+    cursor: pointer;
+}
+
+.review-form fieldset label:not(.rating-option) {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0.4rem 0;
+    font-size: 1.3rem;
+    border: none;
+}
+
+.review-form input[type="submit"] {
+    font-family: var(--font-family);
+    font-size: 1.3rem;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 8px;
+    align-content: center;
+    border-radius: 8px;
+    width: 96%;
+    max-width: 400px;
+    margin: 8px 0;
+    cursor: pointer;
+    border: none;
+}
+
+.review-form input[type="submit"]:hover {
+    background-color: #244E8A;
+}
+
+/*------------------------------------------------------*/
+h2 {
+    font-family: var(--font-family);
+    font-size: 1.8rem;
+    text-align: center;
+    margin: .5rem;
+    color: var(--secondary-color);
+}
+
+.thanks {
+    font-family: var(--font-text);
+    font-size: 1.3rem;
+    color: var(--secondary-color);
+    text-align: center;
+    margin: .5rem;
+    line-height: 1.5;
+}
+
+.back {
+    text-decoration: none;
+    color: var(--primary-color);
+    font-family: var(--font-family);
+    font-size: 1.5rem;
+}
+
+
+
+footer {
+    display: block;
+    padding: 1rem;
+    background-color: var(--primary-color);
+    font-family: var(--font-text);
+    text-align: center;
+    font-size: 1.2rem;
+    color: white;
+}
