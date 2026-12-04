@@ -16,6 +16,7 @@
     <link href="https://fonts.googleapis.com/css2?family=National+Park:wght@200..800&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="styles/siteplan.css">
+    <script src="scripts/siteplan.js" defer></script>
 
 </head>
 <body>
@@ -27,51 +28,78 @@
             <h1>Discovering Yucatan</h1>
 
         </div>
+        <div>
+            <a id="menu" href="#"></a>
+            <nav>
+                <ul class="navigation">
+                    <li><a href="places.html" id="tourist">Tourist Places</a></li>
+                    <li><a href="foods.html" id="food">Traditional Foods</a></li>
+                    <li><a href="culture.html" id="culture">Culture and Traditions</a></li>
+                    <li><a href="tours.html" id="tips">Travel Tips</a></li>
+                    <li><a href="#.html" id="form">Plan Your Trip</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
     
     <main>
+        <img>
+
         <section>
-            <h2>Site Name</h2>
-            <p>Discovering Yucatan - I chose the name Discovering Yucatan because 
-                I want to share the beauty of my state with visitors. The name 
-                invites people to discover its culture, traditions, history, and special places. </p>
-                <p>Optional domain availability: discovering.org</p>
+            <h2>Tourist Places</h2>
+            <p></p>
+            <p>Optional domain availability: discovering.org</p>
         </section>
 
         <section>
-            <h2>Site Purpose</h2>
-            <p>Discovering Yucatan is a website about Yucatán, Mexico. It will 
-                provide information about traditional food and prices, tourist attractions, 
-                local culture, traditions, and travel tips. The website will help tourists 
-                and local people learn more about Yucatan and discover interesting places 
-                and experiences. Visitors will also be able to use a tour form to plan or schedule a tour.</p>
+            <h2>Traditional Foods</h2>
+            <p></p>
 
         </section>
             
         <section>
-            <h2>Scenarios</h2>
+            <h2>Culture and Traditions</h2>
             <ul>
-                <li>Where can I find traditional Yucatecan food, and how much does it cost?</li>
-                <li>How can I book a tour to visit the most popular places in Yucatán?</li>
+                <li></li>
+                <li></li>
             </ul>
         </section>
         
         <section>
-            <h2>Color Schema</h2>
+            <h2>Travel Tips</h2>
             <ul>
-                <li>Dark green (#174A45): used for the header, footer, headings.</li>
-                <li>Blue (#244E8A): used for buttons and links.</li>
-                <li>Cream (#F6F0E4): used for the background.</li>
-                <li>Dark brown (#302A24): used for paragraph text.</li>
+                <li></li>
+                <li></li>
+                <li></li>
+                <li></li>
             </ul>
         </section>
 
         <section>
-            <h2>Typography</h2>
-            <ul>
-                <li>National Park: used for main headings and section headings.</li>
-                <li>Jost: used for paragraphs, navigation, buttons, and forms.</li>
-            </ul>
+            <h2>Plan Your Trip</h2>
+            <form method="get" action="form.html">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="destination">Destination:</label>
+                <select id="destination" name="destination" required>
+                    <option value="" disabled selected>Select a Destination ...</option>
+                    <option value="merida">Merida</option>
+                    <option value="valladolid">Valladolid</option>
+                    <option value="tulum">Tulum</option>
+                    <option value="chichenitza">Chichen Itza</option>
+                </select>
+
+
+                <label for="travelDate">Travel Date:</label>
+                <input type="date" id="travelDate" name="travelDate" required>
+
+                <input type="submit" value="Submit">
+
+            </form>
         </section>
 
         <section class="wireframes">
@@ -86,7 +114,7 @@
     </main>
 
     <footer>
-        <p>&copy; 🌮 Angelica Sulub 🌮</p>
+        <p>&copy; 🌮. 🌮</p>
 
     </footer>
     
