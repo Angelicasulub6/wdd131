@@ -24,9 +24,7 @@
         <img src="images/logo-yucatan.webp" alt="Mayan pyramid in Yucatan, Mexico">
         
         <div class="header-title">
-            <h2>Website Planning Document</h2>
             <h1>Discovering Yucatan</h1>
-
         </div>
         <div>
             <a id="menu" href="#"></a>
@@ -36,7 +34,7 @@
                     <li><a href="foods.html" id="food">Traditional Foods</a></li>
                     <li><a href="culture.html" id="culture">Culture and Traditions</a></li>
                     <li><a href="tours.html" id="tips">Travel Tips</a></li>
-                    <li><a href="#.html" id="form">Plan Your Trip</a></li>
+                    <li><a href="#" id="form">Plan Your Trip</a></li>
                 </ul>
             </nav>
         </div>
@@ -45,37 +43,39 @@
     <main>
         <img>
 
-        <section>
+        <section class="tourist-places">
             <h2>Tourist Places</h2>
-            <p></p>
-            <p>Optional domain availability: discovering.org</p>
+
+            <picture class="hero">
+                <source srcset="images/merida-large.webp" media="(min-width: 640px)">
+
+                <img src="images/chichenitza-small.webp" alt="Chichen Itza Mayan pyramid in Yucatan" width="500" height="500">
+            </picture>
+
+            <img>
+            <p>There are many places you can visit in Yucatán, including archaeological sites, beautiful 
+                natural spots, "magical towns," and other locations.</p>
         </section>
 
-        <section>
+        <section class="food">
             <h2>Traditional Foods</h2>
-            <p></p>
-
+            <p>And when it comes to gastronomy, Yucatecan cuisine is varied; traditional dishes you can 
+                try include cochinita pibil, papadzules, salbutes, and panuchos, among others.</p>
         </section>
             
-        <section>
+        <section class="culture">
             <h2>Culture and Traditions</h2>
-            <ul>
-                <li></li>
-                <li></li>
-            </ul>
-        </section>
+            <p>In general, Mexico is known for its traditions and culture, and the state of Yucatán is 
+                no exception when it comes to such events: the most prominent features in Yucatán include 
+                the *jarana* and *vaquería*, the Mayan heritage, and more.</p>
         
-        <section>
+        <section class="travel-trips">
             <h2>Travel Tips</h2>
-            <ul>
-                <li></li>
-                <li></li>
-                <li></li>
-                <li></li>
-            </ul>
+            <p>While some people travel frequently, others do not; and since every place is different, 
+                here you will find some tips for your travels to Yucatan.</p>
         </section>
 
-        <section>
+        <section class="plan-your-trip">
             <h2>Plan Your Trip</h2>
             <form method="get" action="form.html">
                 <label for="name">Name:</label>
@@ -97,7 +97,7 @@
                 <label for="travelDate">Travel Date:</label>
                 <input type="date" id="travelDate" name="travelDate" required>
 
-                <input type="submit" value="Submit">
+                <input type="submit" value="Plan Trip">
 
             </form>
         </section>
