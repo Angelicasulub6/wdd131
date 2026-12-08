@@ -15,7 +15,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=National+Park:wght@200..800&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="styles/siteplan.css">
+    <link rel="stylesheet" href="styles/index.css">
     <script src="scripts/siteplan.js" defer></script>
 
 </head>
@@ -26,22 +26,20 @@
         <div class="header-title">
             <h1>Discovering Yucatan</h1>
         </div>
-        <div>
-            <a id="menu" href="#"></a>
-            <nav>
-                <ul class="navigation">
-                    <li><a href="places.html" id="tourist">Tourist Places</a></li>
-                    <li><a href="foods.html" id="food">Traditional Foods</a></li>
-                    <li><a href="culture.html" id="culture">Culture and Traditions</a></li>
-                    <li><a href="tours.html" id="tips">Travel Tips</a></li>
-                    <li><a href="#" id="form">Plan Your Trip</a></li>
-                </ul>
-            </nav>
-        </div>
+        
     </header>
-    
     <main>
-        <img>
+        <a id="menu" href="#"></a>
+        <nav>
+            <ul class="navigation">
+                <li><a href="places.html" id="tourist">Tourist Places</a></li>
+                <li><a href="foods.html" id="food">Traditional Foods</a></li>
+                <li><a href="culture.html" id="culture">Culture and Traditions</a></li>
+                <li><a href="tours.html" id="tips">Travel Tips</a></li>
+                <li><a href="#plan-your-trip" id="form">Plan Your Trip</a></li>
+            </ul>
+        </nav>
+        <img src="images/yucatan.webp" alt="Yucatan, Mexico">
 
         <section class="tourist-places">
             <h2>Tourist Places</h2>
@@ -54,8 +52,6 @@
                 <img src="images/colonial.webp" alt="Colonial architecture in Yucatan">
                 <img src="images/pyramide.webp" alt="Mayan pyramid in Yucatan">
             </div>
-                
-            <img>
             <p>There are many places you can visit in Yucatán, including archaeological sites, beautiful 
                 natural spots, "magical towns," and other locations.</p>
 
@@ -90,23 +86,24 @@
                 <button id="tips-button" onclick="window.location.href='tours.html'">Discover Travel Tips</button>
         </section>
 
-        <section class="plan-your-trip">
+        <section class="plan-your-trip" id="plan-your-trip">
+
             <h2>Plan Your Trip</h2>
-
+            
             <form method="get" action="form.html">
-
+                
                 <label for="name">Name:</label>
                 <input type="text" id="name" name="name" required>
-
+                
                 <label for="email">Email:</label>
-                <input type="email" id="email" name="email" required>
-
+                <input type="email" id="email" name="email" placeholder="someone@gmail.com" required>
+                
                 <label for="travelDate">Travel Date:</label>
                 <input type="date" id="travelDate" name="travelDate" required>
-
-                <label>Number of People:</label>
-                <input type="number" name="authors" min="1" required>
-
+                
+                <label for="people">Number of People:</label>
+                <input type="number" id="people" name="authors" min="1" required>
+                
                 <label for="tour">Type of Tour:</label>
                 <select id="tour" name="tour" required>
                     <option value="" disabled selected>Select a Tour ...</option>
@@ -115,9 +112,9 @@
                     <option value="adventure">Adventure Tour</option>
                     <option value="historical">Historical Tour</option>
                 </select>
-
+                
                 <input type="submit" value="Request a Tour">
-
+                
             </form>
         </section>
 
