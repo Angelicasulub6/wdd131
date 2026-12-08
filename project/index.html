@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discovering Yucatan</title>
+
+    <meta name="description" content="page to discover yucatan, a tourism and cultural guide to yucatan, mexico">
+    <meta name="author" content="Angelica Sulub">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=National+Park:wght@200..800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/siteplan.css">
+    <script src="scripts/siteplan.js" defer></script>
+
+</head>
+<body>
+    <header>
+        <img src="images/logo-yucatan.webp" alt="Mayan pyramid in Yucatan, Mexico">
+        
+        <div class="header-title">
+            <h1>Discovering Yucatan</h1>
+        </div>
+        <div>
+            <a id="menu" href="#"></a>
+            <nav>
+                <ul class="navigation">
+                    <li><a href="places.html" id="tourist">Tourist Places</a></li>
+                    <li><a href="foods.html" id="food">Traditional Foods</a></li>
+                    <li><a href="culture.html" id="culture">Culture and Traditions</a></li>
+                    <li><a href="tours.html" id="tips">Travel Tips</a></li>
+                    <li><a href="#" id="form">Plan Your Trip</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <main>
+        <img>
+
+        <section class="tourist-places">
+            <h2>Tourist Places</h2>
+
+            <div class="mobile-image">
+                <img src="images/cenote.webp" alt="Cenote in Yucatan">
+            </div>
+            <div class="desktop-images">
+                <img src="images/cenote.webp" alt="Cenote in Yucatan">
+                <img src="images/colonial.webp" alt="Colonial architecture in Yucatan">
+                <img src="images/pyramide.webp" alt="Mayan pyramid in Yucatan">
+            </div>
+                
+            <img>
+            <p>There are many places you can visit in Yucatán, including archaeological sites, beautiful 
+                natural spots, "magical towns," and other locations.</p>
+
+            <button id="tourist-button" onclick="window.location.href='places.html'">Discover Tourist Places</button>
+        </section>
+
+        <section class="food">
+            <h2>Traditional Foods</h2>
+            <img src="images/food.webp" alt="Traditional Yucatecan food">
+            <p>And when it comes to gastronomy, Yucatecan cuisine is varied; traditional dishes you can 
+                try include cochinita pibil, papadzules, salbutes, and panuchos, among others.</p>
+
+                <button id="food-button" onclick="window.location.href='foods.html'">Discover Traditional Foods</button>
+        </section>
+            
+        <section class="culture">
+            <h2>Culture and Traditions</h2>
+            <img src="images/culture.webp" alt="Traditional Yucatecan dance">
+            <p>In general, Mexico is known for its traditions and culture, and the state of Yucatán is 
+                no exception when it comes to such events: the most prominent features in Yucatán include 
+                the *jarana* and *vaquería*, the Mayan heritage, and more.</p>
+            
+                <button id="culture-button" onclick="window.location.href='culture.html'">Discover Culture and Traditions</button>
+        </section>
+        
+        <section class="travel-trips">
+            <h2>Travel Tips</h2>
+            <img src="images/travel-tips.webp" alt="Travel tips in Yucatan">
+            <p>While some people travel frequently, others do not; and since every place is different, 
+                here you will find some tips for your travels to Yucatan.</p>
+            
+                <button id="tips-button" onclick="window.location.href='tours.html'">Discover Travel Tips</button>
+        </section>
+
+        <section class="plan-your-trip">
+            <h2>Plan Your Trip</h2>
+
+            <form method="get" action="form.html">
+
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="travelDate">Travel Date:</label>
+                <input type="date" id="travelDate" name="travelDate" required>
+
+                <label>Number of People:</label>
+                <input type="number" name="authors" min="1" required>
+
+                <label for="tour">Type of Tour:</label>
+                <select id="tour" name="tour" required>
+                    <option value="" disabled selected>Select a Tour ...</option>
+                    <option value="cultural">Cultural Tour</option>
+                    <option value="gastronomic">Gastronomic Tour</option>
+                    <option value="adventure">Adventure Tour</option>
+                    <option value="historical">Historical Tour</option>
+                </select>
+
+                <input type="submit" value="Request a Tour">
+
+            </form>
+        </section>
+
+    </main>
+
+<footer>
+        &copy; 2026 &bull; Angelica Sulub &bull; 123-456-7799
+
+    </footer>
+    
+</body>
+</html>
