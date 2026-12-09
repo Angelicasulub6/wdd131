@@ -209,3 +209,44 @@ footer {
     font-family: var(--body-font);
     font-size: 1.3rem;
 }
+
+/* ------  TOURIST PLACES IN YUCATAN  ------------------------------- */
+h3 {
+    font-family: var(--heading-font);
+    font-size: 2rem;
+    margin: 0 1.5rem;
+    color: var(--secondary-color);
+}
+
+.places p,
+.foods p {
+    font-family: var(--body-font);
+    font-size: 1.2rem;
+    color: var(--text-color);
+    margin: 1rem 2rem;
+    text-align:justify;
+}
+
+.places img,
+.foods img {
+    width: 400px;
+    height: 250px;
+    object-fit: cover;
+    max-width: 100%;
+    margin: .5rem;
+    display: block;
+    margin: 0 auto;
+}
+
+/* ---------------------------------------------------------------- */
+.culture li,
+.tours li {
+    display: list-item;
+    margin-bottom: 1rem;
+    font-family: var(--body-font);
+    font-size: 1.2rem;
+    color: var(--text-color);
+    margin: 1rem 3rem;
+    max-width: 600px;
+    padding: 0 1rem;
+}
