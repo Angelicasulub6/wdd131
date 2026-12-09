@@ -31,13 +31,21 @@ if (selectTour) {
     tours.forEach(tour => {
         let option = document.createElement("option");
 
-        option.value = tour.id;
-        option.textContent = tour.name;
+        option.value = `${tour.id}`;
+        option.textContent = `${tour.name}`;
 
         selectTour.appendChild(option);
     });
 }
 
+
+const tripForm = document.querySelector(".trip");
+
+if (tripForm) {
+    tripForm.addEventListener("submit", () => {
+        sessionStorage.setItem("formSubmitted", "true");
+    });
+}
 
 
 const formCounter = document.getElementById("formCounter");
@@ -45,8 +53,13 @@ const formCounter = document.getElementById("formCounter");
 if (formCounter) {
     let count = Number(localStorage.getItem("completedForms")) || 0;
 
-    count++;
+    if (sessionStorage.getItem("formSubmitted") === "true") {
+        count++;
 
-    localStorage.setItem("completedForms", count);
-    formCounter.textContent = count;
+        localStorage.setItem("completedForms", count);
+
+        sessionStorage.removeItem("formSubmitted");
+    }
+
+    formCounter.textContent = `${count}`;
 }
