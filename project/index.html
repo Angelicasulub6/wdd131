@@ -39,18 +39,18 @@
                 <li><a href="#plan-your-trip" id="form">Plan Your Trip</a></li>
             </ul>
         </nav>
-        <img class="letters" src="images/yucatan.webp" alt="Yucatan, Mexico">
+        <img class="letters" src="images/yucatan.webp" alt="Yucatan, Mexico" loading="lazy">
 
         <section class="tourist-places">
             <h2>Tourist Places</h2>
 
             <div class="mobile-image">
-                <img src="images/cenote.webp" alt="Cenote in Yucatan">
+                <img src="images/cenote.webp" alt="Cenote in Yucatan" loading="lazy">
             </div>
             <div class="desktop-images">
-                <img src="images/cenote.webp" alt="Cenote in Yucatan">
-                <img src="images/colonial.webp" alt="Colonial architecture in Yucatan">
-                <img src="images/pyramide.webp" alt="Mayan pyramid in Yucatan">
+                <img src="images/cenote.webp" alt="Cenote in Yucatan" loading="lazy">
+                <img src="images/colonial.webp" alt="Colonial architecture in Yucatan" loading="lazy">
+                <img src="images/pyramide.webp" alt="Mayan pyramid in Yucatan" loading="lazy">
             </div>
             <p>There are many places you can visit in Yucatán, including archaeological sites, beautiful 
                 natural spots, "magical towns," and other locations.</p>
@@ -58,24 +58,26 @@
             <button id="tourist-button" onclick="window.location.href='places.html'">Discover Tourist Places</button>
         </section>
 
-        <section class="food">
-            <h2>Traditional Foods</h2>
-            <img src="images/food.webp" alt="Traditional Yucatecan food">
+        <div class="food-culture">
+            <section class="food">
+                <h2>Traditional Foods</h2>
+                <img src="images/food.webp" alt="Traditional Yucatecan food">
             <p>And when it comes to gastronomy, Yucatecan cuisine is varied; traditional dishes you can 
                 try include cochinita pibil, papadzules, salbutes, and panuchos, among others.</p>
-
+                
                 <button id="food-button" onclick="window.location.href='foods.html'">Discover Traditional Foods</button>
-        </section>
+            </section>
             
-        <section class="culture">
-            <h2>Culture and Traditions</h2>
-            <img src="images/culture.webp" alt="Traditional Yucatecan dance">
-            <p>In general, Mexico is known for its traditions and culture, and the state of Yucatán is 
-                no exception when it comes to such events: the most prominent features in Yucatán include 
-                the *jarana* and *vaquería*, the Mayan heritage, and more.</p>
-            
-                <button id="culture-button" onclick="window.location.href='culture.html'">Discover Culture and Traditions</button>
-        </section>
+            <section class="culture">
+                <h2>Culture and Traditions</h2>
+                <img src="images/culture.webp" alt="Traditional Yucatecan dance">
+                <p>In general, Mexico is known for its traditions and culture, and the state of Yucatán is 
+                    no exception when it comes to such events: the most prominent features in Yucatán include 
+                    the *jarana* and *vaquería*, the Mayan heritage, and more.</p>
+                    
+                    <button id="culture-button" onclick="window.location.href='culture.html'">Discover Culture and Traditions</button>
+            </section>
+        </div>
         
         <section class="travel-trips">
             <h2>Travel Tips</h2>
@@ -93,16 +95,16 @@
             <form class="trip" method="get" action="thanks.html">
                 
                 <label for="name">Name:</label>
-                <input class="text" type="text" id="name" name="name" placeholder="Someone" required>
+                <input class="text" type="text" id="name" name="name" autocomplete="name" placeholder="Someone" required>
                 
                 <label for="email">Email:</label>
-                <input class="text" type="email" id="email" name="email" placeholder="someone@gmail.com" required>
+                <input class="text" type="email" id="email" name="email" autocomplete="email" placeholder="someone@gmail.com" required>
                 
                 <label for="travelDate">Travel Date:</label>
                 <input type="date" id="travelDate" class="day" name="travelDate" required>
                 
                 <label for="people">Number of People:</label>
-                <input class="number" type="number" id="people" name="authors" min="1" required>
+                <input class="number" type="number" id="people" name="people" min="1" required>
                 
                 <label for="tour">Type of Tour:</label>
                 <select id="tour" name="tour" required>
@@ -117,9 +119,10 @@
     </main>
 
     <footer>
-        &copy; 2026 &bull; Angelica Sulub &bull; 123-456-7799
+        &copy; 2026 &bull; Angelica Sulub
 
     </footer>
     
 </body>
 </html>
+
